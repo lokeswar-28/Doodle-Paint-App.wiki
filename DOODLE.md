@@ -25,6 +25,24 @@ The GUI of this doodle app: https://drive.google.com/file/d/1Guu5DJRV8YetQHdwUqL
 10. You can change the pencil and eraser size
 11. You can customize your cursor using `root.configure(cursor="filename.cur")`
 
+**HOW TO DRAW USING GESTURE:**
 
+    *First keep your five fingers apart for detection and the proceed with the below steps as per your wish. If any of the below steps does not get detected,
+    then repeat by keeping your five fingers apart and repeat the mode you need.
+
+                                                             **Cursor movement mode**
+
+    *Initially keep the index finger and middle finger apart such that the red dot appears. Then move down your middle finger and use the index finger to 
+    move the cursor.  
+
+                                                               **Clicking mode**
+
+    *Join the middle finger and the index finger together such that the green dot appears, then immediately widen them to click. 
+
+                                                                ** Drawing mode**
+    *join the middle finger and the index finger together such that the green dot appears, then move down your middle finger without widening to 
+    draw. After drawing widen the two fingers to release.
+
+**FOR REFERENCE:** https://drive.google.com/file/d/1LRgU7RueZwiS1iSlrAeOCPU2u1iVoFb5/view?usp=sharing
 
 
