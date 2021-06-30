@@ -40,7 +40,7 @@ The GUI of this doodle app: https://drive.google.com/file/d/1Guu5DJRV8YetQHdwUqL
     *Join the middle finger and the index finger together such that the green dot appears, then immediately widen them to click. 
 
                                                                 ** Drawing mode**
-    *join the middle finger and the index finger together such that the green dot appears, then move down your middle finger without widening to 
+    *Join the middle finger and the index finger together such that the green dot appears, then move down your middle finger without widening to 
     draw. After drawing widen the two fingers to release.
 
 **FOR REFERENCE:** https://drive.google.com/file/d/1LRgU7RueZwiS1iSlrAeOCPU2u1iVoFb5/view?usp=sharing
